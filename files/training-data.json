@@ -1,0 +1,23 @@
+[
+  {
+    "emailEntropy": 1.2,
+    "isDummyEmail": true,
+    "accountAgeLog": 1,
+    "accountIsNew": true,
+    "kycVerified": true,
+    "ipAddressIsDifferentFromLastRequestIp": true,
+    "transactionTimeIsWeekend": true,
+    "transactionTineIsSleepingHours": true,
+    "dayOfTransactionSin": 0.4,
+    "dayOfTransactionCos": 0.2,
+    "hourOfTransactionSin": 0.4,
+    "hourOfTransactionCos": 0.4,
+    "timeSinceLastTransactionLog": 0.2,
+    "lastTransactionAmountIsTheSame": true,
+    "transactionAmountRelativeToMedian": 1.2,
+    "numberOfTransactionsInLast24h": 10,
+    "transactionAmountLog": 2.3,
+    "walletBalanceIsSufficient": false,
+    "isFraud": true
+  }
+]
